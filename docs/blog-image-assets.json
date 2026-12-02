@@ -985,5 +985,110 @@
     "height": 270,
     "bytes": 11968,
     "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-wp-rocket-unauthenticated-rce-cve-2026-125812.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 25002,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-wp-rocket-unauthenticated-rce-cve-2026-125812-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 17090,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-wp-rocket-unauthenticated-rce-cve-2026-125812-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 7128,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-docker-sandboxes-agent-kit-api-key-leak-cve-2026-136998.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 21354,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-docker-sandboxes-agent-kit-api-key-leak-cve-2026-136998-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 14158,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-docker-sandboxes-agent-kit-api-key-leak-cve-2026-136998-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 5776,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/react2keys-react2shell-nextjs-credential-theft-cve-2025-55182.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 23184,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/react2keys-react2shell-nextjs-credential-theft-cve-2025-55182-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 16388,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/react2keys-react2shell-nextjs-credential-theft-cve-2025-55182-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 7062,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-drupal-core-typo3-cms-active-exploitation.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 29058,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-drupal-core-typo3-cms-active-exploitation-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 19916,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-drupal-core-typo3-cms-active-exploitation-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 8136,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-insights-ga-opentelemetry-observability.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 27084,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-insights-ga-opentelemetry-observability-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 19198,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-insights-ga-opentelemetry-observability-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 8490,
+    "quality": 84
   }
 ]
