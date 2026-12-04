@@ -258,5 +258,35 @@
     "slug": "digitalocean-insights-ga-opentelemetry-observability",
     "tool": "built-in image generation",
     "prompt": "Use case: stylized-concept. Asset type: professional personal developer blog cover image. Wide landscape 16:9 conceptual editorial illustration representing unified cloud observability, OpenTelemetry metrics, logs, and distributed tracing: on a warm cream surface (#faf9f6), a central midnight-navy (#182e3e) geometric observability prism collecting three clean flowing streams of slate-blue and amber (#efad70) telemetry nodes from modular cloud compute blocks, database cylinders, and AI agent modules into one balanced unified dashboard sculpture. Polished tactile 3D editorial illustration, restrained geometric forms, soft matte surfaces, subtle paper texture, warm studio lighting, natural soft shadows. Palette: midnight navy (#182e3e), muted slate blue, warm cream background (#faf9f6), and amber accents (#efad70). Centered composition, generous breathing room. No text, lettering, words, numbers, logos, watermarks, or literal software screenshots."
+  },
+  {
+    "slug": "patch-linux-kernel-ipv6-conntrack-firewall-bypass-cve-2026-139281",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream background showing a centered midnight-navy modular Linux network gateway with an interlocking amber firewall gate and shield inspecting, filtering, and aligning geometric packet blocks along dual tracks toward protected backend server nodes, with no text or logos."
+  },
+  {
+    "slug": "patch-jetbrains-teamcity-agent-hijack-cve-2026-136858",
+    "tool": "built-in image generation",
+    "prompt": "Wide 16:9 tactile 3D editorial illustration on a warm cream paper-textured background showing a midnight-navy CI/CD pipeline hub connected to modular build-agent cubes and artifact storage blocks, with a luminous amber keyhole verification shield and padlock sealing a connection bridge to block an unauthorized dark-slate rogue cube."
+  },
+  {
+    "slug": "patch-vbulletin-unauthenticated-rce-vbulletin2shell-cve-2026-137330",
+    "tool": "built-in image generation",
+    "prompt": "16:9 tactile 3D editorial illustration on a warm cream background featuring a midnight-navy and slate-blue modular web forum server stack connected to a relational database cylinder, protected by an interlocking amber inspection gate and firewall shield deflecting malformed geometric blocks without any text or logos."
+  },
+  {
+    "slug": "fake-mcp-servers-github-claude-cursor-beretta-stealer",
+    "tool": "built-in image generation",
+    "prompt": "Wide 16:9 tactile 3D editorial illustration on a warm cream paper-textured background where a central midnight-navy AI coding assistant prism connects via slate-blue modular conduits to an external repository block and a golden keyhole vault, while a translucent amber barrier and inspection lens quarantine a shadowed repository block."
+  },
+  {
+    "slug": "cisa-kev-acronis-backup-cpanel-plesk-cve-2026-87887",
+    "tool": "built-in image generation",
+    "prompt": "Centered tactile 3D 16:9 editorial illustration on a warm cream background featuring a midnight-navy multi-server web hosting control panel cluster linked to layered slate-blue backup vaults, sealed at the plugin conduit by an amber shield and padlock deflecting external probe darts, with no text, numbers, or logos."
+  },
+  {
+    "slug": "post-quantum-cryptography-acceleration-digitalocean-nsa-guidance",
+    "tool": "built-in image generation",
+    "prompt": "Centered 16:9 tactile 3D editorial illustration on a warm cream background depicting a midnight-navy crystalline lattice vault encircled by an amber key-exchange ring and translucent multi-layered shield above slate-blue and navy cloud server nodes connected by amber and slate optical data tracks, with no text, numbers, logos, or watermarks."
   }
 ]

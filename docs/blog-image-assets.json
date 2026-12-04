@@ -1090,5 +1090,131 @@
     "height": 270,
     "bytes": 8490,
     "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-linux-kernel-ipv6-conntrack-firewall-bypass-cve-2026-139281.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 23526,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-linux-kernel-ipv6-conntrack-firewall-bypass-cve-2026-139281-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 15540,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-linux-kernel-ipv6-conntrack-firewall-bypass-cve-2026-139281-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 7052,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-jetbrains-teamcity-agent-hijack-cve-2026-136858.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 29596,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-jetbrains-teamcity-agent-hijack-cve-2026-136858-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 19014,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-jetbrains-teamcity-agent-hijack-cve-2026-136858-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 7886,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-vbulletin-unauthenticated-rce-vbulletin2shell-cve-2026-137330.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 24410,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-vbulletin-unauthenticated-rce-vbulletin2shell-cve-2026-137330-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 17014,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-vbulletin-unauthenticated-rce-vbulletin2shell-cve-2026-137330-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 7292,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/fake-mcp-servers-github-claude-cursor-beretta-stealer.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 15364,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/fake-mcp-servers-github-claude-cursor-beretta-stealer-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 10864,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/fake-mcp-servers-github-claude-cursor-beretta-stealer-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 4824,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-acronis-backup-cpanel-plesk-cve-2026-87887.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 26530,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-acronis-backup-cpanel-plesk-cve-2026-87887-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 18594,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-acronis-backup-cpanel-plesk-cve-2026-87887-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 7440,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/post-quantum-cryptography-acceleration-digitalocean-nsa-guidance.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 58436,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/post-quantum-cryptography-acceleration-digitalocean-nsa-guidance-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 40400,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/post-quantum-cryptography-acceleration-digitalocean-nsa-guidance-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 15992,
+    "quality": 84
   }
 ]
