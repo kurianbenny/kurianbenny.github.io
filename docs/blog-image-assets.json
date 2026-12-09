@@ -1216,5 +1216,131 @@
     "height": 270,
     "bytes": 15992,
     "quality": 84
+  },
+  {
+    "file": "public/images/blog/hashicorp-ci-bot-compromise-pause-terraform-vault-upgrades.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 60864,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/hashicorp-ci-bot-compromise-pause-terraform-vault-upgrades-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 40442,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/hashicorp-ci-bot-compromise-pause-terraform-vault-upgrades-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 14128,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/indirect-prompt-injection-531-websites-ai-coding-agents-git-exfiltration.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 50902,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/indirect-prompt-injection-531-websites-ai-coding-agents-git-exfiltration-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 31312,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/indirect-prompt-injection-531-websites-ai-coding-agents-git-exfiltration-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 11242,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-microsoft-azure-apim-and-exchange-owa-zero-day.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 65472,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-microsoft-azure-apim-and-exchange-owa-zero-day-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 44744,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-microsoft-azure-apim-and-exchange-owa-zero-day-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 16794,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/chrome-distrust-ecdsa-p256-ca-keys-march-2027-tls-audit.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 36780,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/chrome-distrust-ecdsa-p256-ca-keys-march-2027-tls-audit-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 25922,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/chrome-distrust-ecdsa-p256-ca-keys-march-2027-tls-audit-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 10782,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/linux-kernel-tcp-port-hijacking-cve-2026-143532-and-lts-eol.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 52102,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/linux-kernel-tcp-port-hijacking-cve-2026-143532-and-lts-eol-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 33358,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/linux-kernel-tcp-port-hijacking-cve-2026-143532-and-lts-eol-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 12096,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-secrets-manager-ga-apps-and-ai-agents.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 37776,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-secrets-manager-ga-apps-and-ai-agents-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 25312,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-secrets-manager-ga-apps-and-ai-agents-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 10082,
+    "quality": 84
   }
 ]

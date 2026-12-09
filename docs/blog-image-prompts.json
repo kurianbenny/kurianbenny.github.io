@@ -288,5 +288,35 @@
     "slug": "post-quantum-cryptography-acceleration-digitalocean-nsa-guidance",
     "tool": "built-in image generation",
     "prompt": "Centered 16:9 tactile 3D editorial illustration on a warm cream background depicting a midnight-navy crystalline lattice vault encircled by an amber key-exchange ring and translucent multi-layered shield above slate-blue and navy cloud server nodes connected by amber and slate optical data tracks, with no text, numbers, logos, or watermarks."
+  },
+  {
+    "slug": "hashicorp-ci-bot-compromise-pause-terraform-vault-upgrades",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background showing a midnight-navy and muted slate-blue modular infrastructure pipeline hub connected by a dark-slate build branch through a translucent amber inspection shield to a golden amber cryptographic signing vault with a padlock, with no text or logos."
+  },
+  {
+    "slug": "indirect-prompt-injection-531-websites-ai-coding-agents-git-exfiltration",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background showing a glowing amber boundary shield intercepting slate-blue instruction cards floating from a left-hand browser window before they reach a central midnight-navy AI terminal prism linked by conduits to a stacked Git repository vault on the right, with no text or logos."
+  },
+  {
+    "slug": "cisa-kev-microsoft-azure-apim-and-exchange-owa-zero-day",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background featuring a midnight-navy cloud API gateway arch and an email server tower connected by muted slate-blue conduits, protected by an interlocking amber shield and policy filter deflecting dark geometric shards, with no text or logos."
+  },
+  {
+    "slug": "chrome-distrust-ecdsa-p256-ca-keys-march-2027-tls-audit",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a chain of midnight-navy and muted slate-blue certificate links connecting a minimalist matte browser window on the left to a geometric root trust monolith on the right, with a weathered slate-blue link lifting out as an upgraded warm amber golden key link takes its place beneath a hovering amber-tinted magnifying lens, with no text or logos."
+  },
+  {
+    "slug": "linux-kernel-tcp-port-hijacking-cve-2026-143532-and-lts-eol",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a midnight-navy multi-port server switch and kernel core cube feeding dual muted slate-blue network lanes, with a glowing amber port lock and closed routing gate blocking a cracked dark-slate rogue packet block at the lane junction, with no text or logos."
+  },
+  {
+    "slug": "digitalocean-secrets-manager-ga-apps-and-ai-agents",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background featuring a central matte midnight-navy geometric secrets vault with a glowing amber keyhole ring distributing segmented amber short-lived token beams to modular muted slate-blue Kubernetes pod cubes on the left and an orbital faceted AI agent node on the right, with no text or logos."
   }
 ]
