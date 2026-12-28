@@ -318,5 +318,50 @@
     "slug": "digitalocean-secrets-manager-ga-apps-and-ai-agents",
     "tool": "built-in image generation",
     "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background featuring a central matte midnight-navy geometric secrets vault with a glowing amber keyhole ring distributing segmented amber short-lived token beams to modular muted slate-blue Kubernetes pod cubes on the left and an orbital faceted AI agent node on the right, with no text or logos."
+  },
+  {
+    "slug": "google-uncovers-linux-anacron-backdoor-cve-2026-159651",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background showing a midnight-navy Linux server clockwork cube and a muted slate-blue scheduled task track where a glowing amber inspection lens isolates and ejects a hidden dark-slate payload block, with no text or logos."
+  },
+  {
+    "slug": "patch-adminer-pre-auth-rce-and-docker-image-lag",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a midnight-navy database management console connected to slate-blue database cylinders inside a modular container block, shielded at the login gate by an interlocking amber firewall barrier deflecting malformed dark-slate tokens, with no text or logos."
+  },
+  {
+    "slug": "w3c-breach-nu-html-checker-rce-ghsa-h42g-x9f9-rgvr",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a midnight-navy web markup validator gateway connected to slate-blue geometric document cards, where a glowing amber security bulkhead seals off a rogue schema conduit leading toward an inner golden credential vault, with no text or logos."
+  },
+  {
+    "slug": "cisa-kev-december-2026-nextjs-drupal-vite-acronis-edge-alerts",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background featuring midnight-navy web framework blocks, a modular CMS node, and a perimeter firewall arch linked by muted slate-blue conduits, protected at the center by a glowing amber verification shield and padlock badge, with no text or logos."
+  },
+  {
+    "slug": "fork-pull-requests-and-ci-pipeline-secret-theft-gemini-cli-pymilvus",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background showing a midnight-navy code repository hub receiving slate-blue fork pull request branches through a glowing amber approval gate that quarantines rogue build blocks away from a golden secrets vault, with no text or logos."
+  },
+  {
+    "slug": "wordpress-plugin-mass-scanning-and-syncpress-attacks",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a midnight-navy modular CMS web stack with a slate-blue media upload conduit guarded by an amber execution lock and inspection shield blocking incoming dark geometric probe darts, with no text or logos."
+  },
+  {
+    "slug": "webrtc-checkout-skimmers-partyline-quickfetch-csp-bypass",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a midnight-navy e-commerce checkout terminal and slate-blue payment card slot beneath a translucent inspection gate arch, where a glowing amber security shield intercepts an unauthorized peer-to-peer tunnel bypassing the gate, with no text or logos."
+  },
+  {
+    "slug": "digitalocean-stripe-projects-cli-and-post-quantum-ssh-keys",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a midnight-navy developer terminal plinth linked by slate-blue pipelines to cloud server nodes and a database cylinder, secured by a glowing amber post-quantum key ring and spend-limit dial, with no text or logos."
+  },
+  {
+    "slug": "patch-terminal-vim-modeline-rce-cve-2026-160591",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a midnight-navy terminal editor window and a slate-blue text document block where a glowing amber sandbox barrier blocks disguised geometric key shards from reaching an execution gear, with no text or logos."
   }
 ]

@@ -1342,5 +1342,194 @@
     "height": 270,
     "bytes": 10082,
     "quality": 84
+  },
+  {
+    "file": "public/images/blog/google-uncovers-linux-anacron-backdoor-cve-2026-159651.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 36680,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/google-uncovers-linux-anacron-backdoor-cve-2026-159651-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 23856,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/google-uncovers-linux-anacron-backdoor-cve-2026-159651-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 9264,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-adminer-pre-auth-rce-and-docker-image-lag.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 35242,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-adminer-pre-auth-rce-and-docker-image-lag-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 23526,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-adminer-pre-auth-rce-and-docker-image-lag-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 9124,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/w3c-breach-nu-html-checker-rce-ghsa-h42g-x9f9-rgvr.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 49310,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/w3c-breach-nu-html-checker-rce-ghsa-h42g-x9f9-rgvr-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 33424,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/w3c-breach-nu-html-checker-rce-ghsa-h42g-x9f9-rgvr-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 12904,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-december-2026-nextjs-drupal-vite-acronis-edge-alerts.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 41178,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-december-2026-nextjs-drupal-vite-acronis-edge-alerts-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 27586,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-december-2026-nextjs-drupal-vite-acronis-edge-alerts-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 11386,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/fork-pull-requests-and-ci-pipeline-secret-theft-gemini-cli-pymilvus.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 45398,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/fork-pull-requests-and-ci-pipeline-secret-theft-gemini-cli-pymilvus-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 29856,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/fork-pull-requests-and-ci-pipeline-secret-theft-gemini-cli-pymilvus-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 11500,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/wordpress-plugin-mass-scanning-and-syncpress-attacks.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 27320,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/wordpress-plugin-mass-scanning-and-syncpress-attacks-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 18588,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/wordpress-plugin-mass-scanning-and-syncpress-attacks-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 7448,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/webrtc-checkout-skimmers-partyline-quickfetch-csp-bypass.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 28990,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/webrtc-checkout-skimmers-partyline-quickfetch-csp-bypass-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 18078,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/webrtc-checkout-skimmers-partyline-quickfetch-csp-bypass-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 6718,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-stripe-projects-cli-and-post-quantum-ssh-keys.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 38364,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-stripe-projects-cli-and-post-quantum-ssh-keys-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 26126,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-stripe-projects-cli-and-post-quantum-ssh-keys-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 10262,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-terminal-vim-modeline-rce-cve-2026-160591.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 24674,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-terminal-vim-modeline-rce-cve-2026-160591-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 17196,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-terminal-vim-modeline-rce-cve-2026-160591-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 7130,
+    "quality": 84
   }
 ]
