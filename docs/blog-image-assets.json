@@ -1531,5 +1531,215 @@
     "height": 270,
     "bytes": 7130,
     "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-laravel-livewire-unauthenticated-rce-ghsa-cj62-77f8-5j8p.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 34130,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-laravel-livewire-unauthenticated-rce-ghsa-cj62-77f8-5j8p-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 22884,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-laravel-livewire-unauthenticated-rce-ghsa-cj62-77f8-5j8p-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 9046,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/qemu-vm-escape-cve-2026-137688-vps-power-cycle.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 26896,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/qemu-vm-escape-cve-2026-137688-vps-power-cycle-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 18294,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/qemu-vm-escape-cve-2026-137688-vps-power-cycle-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 6356,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-linux-kernel-bunkerbuster-ipv6-firewall-bypass-cve-2026-157642.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 28074,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-linux-kernel-bunkerbuster-ipv6-firewall-bypass-cve-2026-157642-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 19136,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/patch-linux-kernel-bunkerbuster-ipv6-firewall-bypass-cve-2026-157642-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 8116,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/ansible-galaxy-breach-revoke-github-oauth-and-verify-collections.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 48758,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/ansible-galaxy-breach-revoke-github-oauth-and-verify-collections-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 34056,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/ansible-galaxy-breach-revoke-github-oauth-and-verify-collections-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 13112,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/apache-software-foundation-breach-public-syncope-demo-lessons.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 24458,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/apache-software-foundation-breach-public-syncope-demo-lessons-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 16502,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/apache-software-foundation-breach-public-syncope-demo-lessons-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 6676,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/mailcow-sogo-container-file-read-mailbox-exposure-2026-12b.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 35386,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/mailcow-sogo-container-file-read-mailbox-exposure-2026-12b-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 23958,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/mailcow-sogo-container-file-read-mailbox-exposure-2026-12b-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 9392,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/bytedance-ui-tars-cve-2026-81735-and-mcp-dns-rebinding.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 24894,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/bytedance-ui-tars-cve-2026-81735-and-mcp-dns-rebinding-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 16556,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/bytedance-ui-tars-cve-2026-81735-and-mcp-dns-rebinding-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 6538,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/pypi-npm-supply-chain-adalflow-stealer-and-cryraster-svg-rat.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 25826,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/pypi-npm-supply-chain-adalflow-stealer-and-cryraster-svg-rat-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 16742,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/pypi-npm-supply-chain-adalflow-stealer-and-cryraster-svg-rat-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 6570,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-late-december-2026-glpi-movable-type-sonicwall-servicenow.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 52878,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-late-december-2026-glpi-movable-type-sonicwall-servicenow-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 35774,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/cisa-kev-late-december-2026-glpi-movable-type-sonicwall-servicenow-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 13732,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-kubernetes-cve-2026-124275-and-harness-app-platform.webp",
+    "width": 1280,
+    "height": 720,
+    "bytes": 14298,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-kubernetes-cve-2026-124275-and-harness-app-platform-960.webp",
+    "width": 960,
+    "height": 540,
+    "bytes": 10004,
+    "quality": 84
+  },
+  {
+    "file": "public/images/blog/digitalocean-kubernetes-cve-2026-124275-and-harness-app-platform-480.webp",
+    "width": 480,
+    "height": 270,
+    "bytes": 4470,
+    "quality": 84
   }
 ]

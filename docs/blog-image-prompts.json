@@ -363,5 +363,55 @@
     "slug": "patch-terminal-vim-modeline-rce-cve-2026-160591",
     "tool": "built-in image generation",
     "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a midnight-navy terminal editor window and a slate-blue text document block where a glowing amber sandbox barrier blocks disguised geometric key shards from reaching an execution gear, with no text or logos."
+  },
+  {
+    "slug": "patch-laravel-livewire-unauthenticated-rce-ghsa-cj62-77f8-5j8p",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a midnight-navy Laravel web application card stack and slate-blue pagination tabs guarded by a glowing amber verification gate blocking malformed dark-slate request tokens, with no text or logos."
+  },
+  {
+    "slug": "qemu-vm-escape-cve-2026-137688-vps-power-cycle",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background showing a midnight-navy hypervisor tower housing modular slate-blue virtual server cubes, with a glowing amber isolation bulkhead and power-cycle toggle switch sealing off a network conduit, with no text or logos."
+  },
+  {
+    "slug": "patch-linux-kernel-bunkerbuster-ipv6-firewall-bypass-cve-2026-157642",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting slate-blue geometric packet fragments approaching a midnight-navy firewall gate, where a glowing amber inspection prism realigns valid blocks toward a midnight-navy interlocking kernel core while deflecting dark-slate unauthorized blocks, with no text or logos."
+  },
+  {
+    "slug": "ansible-galaxy-breach-revoke-github-oauth-and-verify-collections",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured backdrop featuring a midnight-navy automation registry hub and slate-blue deployment blocks, where a glowing amber padlock severs incoming dark conduit cables on the left while illuminating verified slate-blue release package cubes with amber seals on the right, with no text or logos."
+  },
+  {
+    "slug": "apache-software-foundation-breach-public-syncope-demo-lessons",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting a midnight-navy public sandbox display connected via a muted slate-blue bridge to a backup cylinder and credential vault, with a glowing amber bulkhead cleanly severing the link, with no text or logos."
+  },
+  {
+    "slug": "mailcow-sogo-container-file-read-mailbox-exposure-2026-12b",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on warm cream paper texture showing a midnight-navy mail server cabinet with envelope-filled mailbox drawers linked to a slate-blue webmail container, protected by a glowing amber shield and padlock deflecting jagged dark path-traversal shards, with no text or logos."
+  },
+  {
+    "slug": "bytedance-ui-tars-cve-2026-81735-and-mcp-dns-rebinding",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on warm cream textured paper showing a centered browser perimeter housing a midnight-navy AI agent node and slate-blue command tool modules, guarded at the edge by a glowing amber padlock and shield blocking a dark-slate circular DNS rebinding loop, with no text or logos."
+  },
+  {
+    "slug": "pypi-npm-supply-chain-adalflow-stealer-and-cryraster-svg-rat",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background depicting midnight-navy package cubes beside a muted slate-blue vector node card, with a glowing amber inspection lens revealing translucent metadata plates and a dark-slate hidden payload shard inside, with no text or logos."
+  },
+  {
+    "slug": "cisa-kev-late-december-2026-glpi-movable-type-sonicwall-servicenow",
+    "tool": "built-in image generation",
+    "prompt": "Tactile 3D editorial illustration on a warm cream paper-textured background showing midnight-navy IT ticketing, CMS publishing, and VPN gateway nodes linked by slate-blue conduits and guarded by a centered forensic shield with a glowing amber verification badge, with no text or logos."
+  },
+  {
+    "slug": "digitalocean-kubernetes-cve-2026-124275-and-harness-app-platform",
+    "tool": "local headless SVG render",
+    "prompt": "Tactile 3D isometric editorial illustration on a warm cream paper-textured background depicting a midnight-navy Kubernetes control plane gateway and slate-blue app deployment nodes connected to an agent sandbox, shielded by a glowing amber patch seal and low-latency conduits, with no text or logos."
   }
 ]
